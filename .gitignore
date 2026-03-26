@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+
+credentials-sheets.json
+token-sheets.pickle
+token-drive.pickle
+
+*.pdf
+*.png
+*.mp4
+
+screenshot/
